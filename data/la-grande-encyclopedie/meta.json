@@ -1,0 +1,51 @@
+{
+  "title": "La Grande Encyclopédie",
+  "edition": "1st edition, 1886–1902, 31 volumes",
+  "years": "1886–1902",
+  "volumes": 31,
+  "articles": 138929,
+  "words": 46308361,
+  "letters": 26,
+  "source": "HathiTrust record 001464697 (COMPLETE, University of Michigan, two copies of most volumes); Internet Archive lagrandeencyclopNNdref (primary, all 31 vols) and Michigan mirrors agf6662.NNNN.001.umich.edu (second copies of the same edition, used throughout for cross-reference and gap-fill). General secretaries: vols. 1–18 F. Camille Dreyfus; vols. 19–31 André Berthelot. Vols. 23–31 published by the Société anonyme de La Grande encyclopédie. Paris: H. Lamirault, 1886–1902. Every volume's title page was read as an image during cleanup.",
+  "key_note": "Keys are lowercase with non-alphanumerics stripped, as in the Britannica/Chambers's/Catholic/New International/Collier's/World Book/Compton's builds — with one French difference: accents are transliterated to ASCII BEFORE stripping (É/È/Ê/Ë->E, À/Â->A, Ç->C, Œ->OE, Æ->AE, Ü/Û->U, Ï/Î->I, Ô->O, Ù->U, Ÿ->Y, Ñ->N), so ÉCOLE files under E as 'ecole', ÇA as 'ca', ŒUVRE as 'oeuvre'. Leading digits are stripped from the KEY only (fused folio numbers); the display headword is kept verbatim.",
+  "honest_limits": "No English translation yet — the text is the French original of the 1st edition (1886–1902); translation is a separate decision (costs + sample go to Larry first). Plates are NOT included — maps, portraits and full-page pictures are a separate later job. 1,835 five-digit years and 582 two-glued-years are unfixed: the five-digit runs need a page-image check each (the dominant mechanism is the final loop digit of the true year read as '11'), and the two-glued-years need a hyphen/en-dash, not a space. YABLONOVYI 'p. 99' is PROBABLE, not certain. 9 vol. 31 sub-entries live inside primary entries, not split out as standalone entries (their content is present in the assembled text). Print errors are kept as printed (e.g. MAIORESCU '(Filus)'); the encyclopaedia is a historic record — nothing was dropped or corrected because the writer was judged wrong. Proofread coverage is partial everywhere (per-volume files state the coverage); a later proofread should work volume by volume. Open digit discrepancies: vol. 17 Marne FONTAINE '190 hab.' vs Michigan '196 hab.'; vol. 30 STRAUSS visible garbles noted, not verified; VOSS Johann-Heinrich 'Nuits' translation year — Michigan 1785 vs primary 1783 (Michigan kept). GAP-FILL (2026-11-28, Michigan second copy): 46 entries recovered that the primary scan lacks — vol. 09: 3 (CATACAUSTIQUE, CATHOLICIANI Officiales, CECINA); vol. 31: 43, including VOSS (Gérard-Joseph). Vol. 09: 168 second-copy articles could not be recovered; all but the 3 inserted here are Michigan false articles. Folios restart at 1 in each volume (each volume is paginated separately); vol. 28 runs to folio 1256 and vol. 31 to 1344, the rest to about 1200.",
+  "per_volume": {
+    "1": 3207,
+    "2": 2752,
+    "3": 3197,
+    "4": 3167,
+    "5": 4312,
+    "6": 4032,
+    "7": 4200,
+    "8": 4190,
+    "9": 3908,
+    "10": 3448,
+    "11": 3122,
+    "12": 2233,
+    "13": 4737,
+    "14": 4235,
+    "15": 3294,
+    "16": 3186,
+    "17": 3679,
+    "18": 4248,
+    "19": 5873,
+    "20": 4580,
+    "21": 7939,
+    "22": 6378,
+    "23": 5494,
+    "24": 6147,
+    "25": 4402,
+    "26": 3727,
+    "27": 3493,
+    "28": 4593,
+    "29": 7999,
+    "30": 4677,
+    "31": 8480
+  },
+  "shards": {
+    "c": [
+      "c.json",
+      "c2.json"
+    ]
+  }
+}

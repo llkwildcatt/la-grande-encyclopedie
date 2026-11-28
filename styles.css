@@ -1,0 +1,269 @@
+/* Webster's 1828 Dictionary — plain, book-like, readable on phone and computer. */
+:root {
+  --ink: #1f1a14;
+  --paper: #fdf8ef;
+  --accent: #7a4a1f;
+  --muted: #6b5d4f;
+  --line: #d8cbb6;
+  --card: #fffdf7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+a { color: var(--accent); }
+a:hover { text-decoration: underline; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.masthead {
+  background: #2e2118;
+  color: #f3e9d7;
+  padding: 1.4rem 1rem 1.2rem;
+}
+.masthead-inner { max-width: 760px; margin: 0 auto; }
+.masthead h1 { margin: 0; font-size: 1.7rem; line-height: 1.2; font-weight: normal; }
+.masthead h1 a { color: #f3e9d7; text-decoration: none; }
+.masthead h1 a:hover { text-decoration: underline; }
+.subtitle { margin: 0.2rem 0 1rem; color: #cbb894; font-size: 1rem; }
+
+#search-form { display: flex; gap: 0.5rem; }
+#search-box {
+  flex: 1;
+  font-family: inherit;
+  font-size: 1.05rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #6b5d4f;
+  border-radius: 4px;
+  background: #fffdf7;
+  color: var(--ink);
+}
+#search-form button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid #6b5d4f;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+#search-form button:hover { background: #8d5a28; }
+
+.suggestions {
+  margin-top: 0.3rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.suggestions a {
+  display: block;
+  padding: 0.45rem 0.8rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid #efe6d3;
+}
+.suggestions a:last-child { border-bottom: 0; }
+.suggestions a:hover, .suggestions a:focus { background: #f3e9d7; }
+
+.letters { margin-top: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.letters a {
+  color: var(--accent);
+  text-decoration: none;
+  padding: 0.1rem 0.45rem;
+  border-radius: 3px;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+.letters a:hover { background: var(--accent); color: #fff; }
+
+.sitenav { margin-top: 0.7rem; font-size: 1rem; }
+.sitenav a { color: #f3e9d7; text-decoration: none; margin-right: 1.2rem; border-bottom: 1px solid #6b5d4f; padding-bottom: 0.1rem; }
+.sitenav a:hover { color: #fff; border-bottom-color: #f3e9d7; }
+
+main { max-width: 760px; margin: 0 auto; padding: 1.4rem 1rem 2rem; }
+.loading, .error { color: var(--muted); }
+.article-meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.5rem; }
+
+.entry h2 {
+  font-size: 1.9rem;
+  margin: 0 0 0.6rem;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+}
+.entry .definition { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.2rem; }
+.entry .definition p { margin: 0.6rem 0; }
+.entry .definition p:first-child { margin-top: 0; }
+.entry .definition p:last-child { margin-bottom: 0; }
+.entry .definition hr { border: 0; border-top: 1px solid var(--line); margin: 1rem 0; }
+
+.wordnav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.2rem; font-size: 0.95rem; }
+.wordnav a { text-decoration: none; }
+.wordnav a:hover { text-decoration: underline; }
+
+.home h2, .about h2, .browse h2 { font-size: 1.5rem; font-weight: normal; margin: 0 0 0.6rem; }
+.home p, .about p { margin: 0.6rem 0; }
+.home .random { margin-top: 1.2rem; }
+.home .random button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--card);
+  color: var(--accent);
+  cursor: pointer;
+}
+.home .random button:hover { background: #f3e9d7; }
+
+.wordlist { columns: 3; column-gap: 1.5rem; list-style: none; padding: 0; margin: 0.5rem 0; }
+.wordlist li { break-inside: avoid; }
+.wordlist a { text-decoration: none; color: var(--ink); }
+.wordlist a:hover { color: var(--accent); text-decoration: underline; }
+
+.notfound h2 { font-size: 1.5rem; font-weight: normal; }
+.notfound ul { padding-left: 1.2rem; }
+
+footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  border-top: 1px solid var(--line);
+}
+footer p { margin: 0.6rem 0; }
+
+.bible-feature {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.4rem;
+}
+.bible-feature h2 { font-size: 1.4rem; margin: 0 0 0.4rem; font-weight: normal; }
+.bible-feature p { margin: 0.5rem 0; }
+.bible-feature form { display: flex; gap: 0.5rem; margin: 0.6rem 0; }
+.bible-feature input {
+  flex: 1;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+}
+.bible-feature button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+.bible-feature button:hover { background: #8d5a28; }
+
+.bible h2 { font-size: 1.5rem; font-weight: normal; margin: 0 0 0.6rem; }
+.bible h3 { font-size: 1.2rem; font-weight: normal; margin: 1.2rem 0 0.4rem; }
+.bible p { margin: 0.6rem 0; }
+.booklist { columns: 2; column-gap: 1.5rem; list-style: none; padding: 0; margin: 0.5rem 0; }
+.booklist li { break-inside: avoid; }
+.booklist a { text-decoration: none; color: var(--ink); }
+.booklist a:hover { color: var(--accent); text-decoration: underline; }
+.chapterlist { list-style: none; padding: 0; margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chapterlist a {
+  display: inline-block;
+  min-width: 2.2rem;
+  text-align: center;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--card);
+  text-decoration: none;
+  color: var(--ink);
+}
+.chapterlist a:hover { background: #f3e9d7; }
+.chapter { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.2rem; }
+.chapter .verse { margin: 0.55rem 0; }
+.chapter .verse.highlight { background: #f7e8c8; border-radius: 4px; padding: 0.2rem 0.3rem; margin-left: -0.3rem; margin-right: -0.3rem; }
+.vnum { font-size: 0.75em; vertical-align: super; color: var(--accent); margin-right: 0.35em; font-weight: bold; }
+.search-results { list-style: none; padding: 0; margin: 0.5rem 0; }
+.search-results li { padding: 0.6rem 0; border-bottom: 1px solid #efe6d3; }
+.search-results li:last-child { border-bottom: 0; }
+.search-results mark { background: #f7e8c8; }
+
+.doc h2 { font-size: 1.5rem; font-weight: normal; margin: 0 0 0.4rem; }
+.doc h3 { font-size: 1.2rem; font-weight: normal; margin: 1.4rem 0 0.4rem; }
+.doc p { margin: 0.7rem 0; }
+.doc-source { color: var(--muted); font-size: 0.92rem; }
+.doctoc { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 0.8rem 1.2rem; margin: 1rem 0; }
+.doctoc h3 { margin: 0 0 0.4rem; }
+.doctoc ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.5rem; }
+.doctoc li { break-inside: avoid; }
+.doc blockquote {
+  background: var(--card);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  margin: 1rem 0;
+  padding: 0.7rem 1rem;
+}
+.doc blockquote p { margin: 0; }
+.doc blockquote footer { color: var(--muted); font-size: 0.92rem; margin-top: 0.4rem; }
+.doclist { list-style: none; padding: 0; margin: 0.5rem 0; }
+.doclist li { padding: 0.7rem 0; border-bottom: 1px solid #efe6d3; }
+.doclist li:last-child { border-bottom: 0; }
+.doclist a { font-size: 1.1rem; }
+
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .masthead h1 { font-size: 1.4rem; }
+  .wordlist { columns: 2; }
+  .entry h2 { font-size: 1.6rem; }
+}
+
+/* Full-page plates (maps, portraits, pictures), illustrated edition. */
+figure.plate { margin: 1.5em 0; text-align: center; }
+figure.plate img { max-width: 100%; height: auto; border: 1px solid #ccc; background: #fff; }
+figure.plate figcaption { font-size: 0.9em; color: var(--muted); margin-top: 0.4em; }
+
+/* Volume 8 — Fact-Index entries are not articles. */
+.index-badge {
+  display: inline-block;
+  font-size: 0.65em;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 3px;
+  padding: 0.1em 0.45em;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.flag-note {
+  color: var(--muted);
+  font-size: 0.92rem;
+  border-left: 4px solid var(--accent);
+  padding: 0.4rem 0.8rem;
+  margin: 0.8rem 0;
+  background: var(--card);
+}
+.ref-links { font-size: 0.95rem; margin-top: 0.8rem; }
